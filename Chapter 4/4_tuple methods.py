@@ -1,0 +1,7 @@
+a=(5,36,68,87,56,47,5)
+print(a)
+print(type(a))
+k=a.count(5)
+print(k)
+i=a.index(87)
+print(i)

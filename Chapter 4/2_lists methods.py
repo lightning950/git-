@@ -1,0 +1,12 @@
+l1=[23,5,2,78,46,9]
+print(l1)
+l1.sort()
+print(l1)
+# l1.reverse()
+# print(l1)
+l1.remove(5)
+print(l1)
+l1.insert(3,777)
+print(l1)
+l1.sort()
+print(l1)
